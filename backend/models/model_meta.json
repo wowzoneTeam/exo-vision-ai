@@ -1,0 +1,50 @@
+{
+  "chosen_model": "RandomForest",
+  "classes": [
+    "CANDIDATE",
+    "CONFIRMED",
+    "FALSE POSITIVE"
+  ],
+  "feature_columns": [
+    "orbital_period",
+    "planet_radius",
+    "planet_mass",
+    "star_radius",
+    "star_mass",
+    "star_teff",
+    "eq_temp",
+    "transit_depth",
+    "transit_duration",
+    "impact_param",
+    "transit_depth_calc",
+    "orbital_speed"
+  ],
+  "scores": {
+    "f1_lr": 0.5911634162315554,
+    "f1_rf": 0.7628226514360156,
+    "f1_xgb": 0.761998947858848,
+    "acc_lr": 0.6349918433931484,
+    "acc_rf": 0.8507340946166395,
+    "acc_xgb": 0.8641924959216966
+  },
+  "best_params": {
+    "LR": {
+      "C": 10.0,
+      "penalty": "l2",
+      "solver": "lbfgs"
+    },
+    "RF": {
+      "max_depth": 20,
+      "min_samples_leaf": 2,
+      "min_samples_split": 2,
+      "n_estimators": 300
+    },
+    "XGB": {
+      "colsample_bytree": 1.0,
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 500,
+      "subsample": 0.8
+    }
+  }
+}

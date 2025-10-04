@@ -1,0 +1,48 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: exovision-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/models:ro
+    environment:
+      - MODEL_PATH=/models/best_model.joblib
+      - SCALER_PATH=/models/scaler.joblib
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - exovision
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: exovision-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_BACKEND_URL=http://backend:8000
+      - BACKEND_URL=http://backend:8000
+      - NASA_API_KEY=${NASA_API_KEY:-DEMO_KEY}
+      - NEXT_PUBLIC_APP_NAME=ExoVision AI
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - exovision
+
+networks:
+  exovision:
+    driver: bridge
+
+volumes:
+  models:

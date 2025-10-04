@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "Home",
+    "classify": "Classify",
+    "batch": "Batch Analysis",
+    "gallery": "Gallery",
+    "about": "About"
+  },
+  "hero": {
+    "title": "ExoVision AI",
+    "subtitle": "Discover New Worlds with Machine Learning",
+    "description": "Advanced AI platform for automated exoplanet identification using NASA's Kepler, K2, and TESS mission data",
+    "cta": "Start Classifying"
+  },
+  "metrics": {
+    "title": "Live Metrics",
+    "predictions": "Total Predictions",
+    "confirmed": "Confirmed",
+    "candidate": "Candidate",
+    "falsePositive": "False Positive",
+    "latency": "Avg Latency"
+  },
+  "classify": {
+    "title": "Exoplanet Classifier",
+    "subtitle": "Enter stellar and planetary parameters for classification",
+    "form": {
+      "orbitalPeriod": "Orbital Period (days)",
+      "planetRadius": "Planet Radius (Earth radii)",
+      "starRadius": "Star Radius (solar radii)",
+      "starMass": "Star Mass (solar masses)",
+      "starTeff": "Star Temperature (K)",
+      "eqTemp": "Equilibrium Temperature (K)",
+      "transitDepth": "Transit Depth (optional)",
+      "transitDuration": "Transit Duration (hours, optional)",
+      "impactParam": "Impact Parameter (optional)"
+    },
+    "submit": "Classify",
+    "results": "Classification Results",
+    "label": "Prediction",
+    "probabilities": "Probabilities",
+    "explanation": "Feature Importance"
+  },
+  "batch": {
+    "title": "Batch Analysis",
+    "subtitle": "Upload CSV file for bulk classification",
+    "upload": "Upload CSV",
+    "dragDrop": "Drag and drop CSV file here, or click to select",
+    "results": "Results",
+    "summary": "Summary",
+    "export": "Export Results"
+  },
+  "gallery": {
+    "title": "NASA Image Gallery",
+    "subtitle": "Explore stunning imagery from space",
+    "search": "Search images..."
+  },
+  "about": {
+    "title": "About ExoVision AI",
+    "mission": "Our Mission",
+    "team": "Team Techzone",
+    "challenge": "NASA Space Apps Challenge 2025",
+    "tech": "Technologies",
+    "impact": "Impact"
+  },
+  "footer": {
+    "disclaimer": "This website is not affiliated with NASA. NASA imagery is used under NASA media usage guidelines."
+  },
+  "demo": {
+    "banner": "Demo Mode: Using simulated model predictions"
+  }
+}
